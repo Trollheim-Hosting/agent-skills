@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "trollheim": {
+    "trollheim-hosting": {
       "type": "http",
       "url": "https://www.trollheim-hosting.no/api/mcp"
     }
