@@ -1,5 +1,5 @@
 ---
-name: trollheim-apps
+name: trollheim-hosting
 description: Deploy, list, restart, start and stop container apps on Trollheim Hosting, and check their status and logs, through the Trollheim MCP server. Use when the user asks to ship a new image or version, roll back, restart an app, see which apps are running, or find out why an app is down on Trollheim Hosting.
 ---
 
