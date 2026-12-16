@@ -1,0 +1,19 @@
+{
+  "name": "trollheim",
+  "version": "1.0.0",
+  "description": "Deploy, list and restart your Trollheim Hosting apps from Claude. Installs the Trollheim MCP server and the skills that use it.",
+  "author": {
+    "name": "Trollheim Hosting",
+    "url": "https://www.trollheim-hosting.no"
+  },
+  "homepage": "https://docs.trollheim-hosting.no",
+  "repository": "https://github.com/trollheim/agent-skills",
+  "keywords": [
+    "hosting",
+    "containers",
+    "deploy",
+    "norway"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.trollheim-hosting.no/en/privacy"
+}

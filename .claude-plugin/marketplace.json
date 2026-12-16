@@ -1,0 +1,17 @@
+{
+  "name": "trollheim",
+  "owner": {
+    "name": "Trollheim Hosting",
+    "url": "https://www.trollheim-hosting.no"
+  },
+  "metadata": {
+    "description": "Plugins and skills for Trollheim Hosting, Norwegian cloud hosting."
+  },
+  "plugins": [
+    {
+      "name": "trollheim",
+      "source": "./",
+      "description": "Deploy, list and restart your Trollheim Hosting apps from Claude."
+    }
+  ]
+}
