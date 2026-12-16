@@ -1,5 +1,5 @@
 {
-  "name": "trollheim",
+  "name": "trollheim-hosting",
   "version": "1.0.0",
   "description": "Deploy, list and restart your Trollheim Hosting apps from Claude. Installs the Trollheim MCP server and the skills that use it.",
   "author": {

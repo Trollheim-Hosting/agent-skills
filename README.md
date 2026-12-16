@@ -16,7 +16,7 @@ The plugin adds the MCP server and the skills in one step:
 
 ```
 /plugin marketplace add Trollheim-Hosting/agent-skills
-/plugin install trollheim@trollheim
+/plugin install trollheim-hosting@trollheim-hosting
 ```
 
 Then run `/mcp`, pick `trollheim`, choose Authenticate and sign in in the browser.

@@ -13,7 +13,7 @@ The tools are `list_apps`, `get_app`, `get_logs`, `get_metrics`, `start_app`, `s
 
 If you have none of them, the server is not connected. Tell the user to add it and sign in, then stop:
 
-- Claude Code with the `trollheim` plugin installed: the server is already added. Run `/mcp`, pick `trollheim` and choose Authenticate.
+- Claude Code with the `trollheim-hosting` plugin installed: the server is already added. Run `/mcp`, pick `trollheim` and choose Authenticate.
 - Claude Code without the plugin: `claude mcp add --transport http trollheim https://www.trollheim-hosting.no/api/mcp`, then `/mcp`, pick `trollheim` and choose Authenticate.
 - Other clients: add a remote (Streamable HTTP) MCP server with the URL `https://www.trollheim-hosting.no/api/mcp`. The client signs in with OAuth.
 

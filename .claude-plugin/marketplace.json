@@ -1,5 +1,5 @@
 {
-  "name": "trollheim",
+  "name": "trollheim-hosting",
   "owner": {
     "name": "Trollheim Hosting",
     "url": "https://www.trollheim-hosting.no"
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "trollheim",
+      "name": "trollheim-hosting",
       "source": "./",
       "description": "Deploy, list and restart your Trollheim Hosting apps from Claude."
     }
